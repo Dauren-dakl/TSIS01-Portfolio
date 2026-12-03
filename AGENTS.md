@@ -1,0 +1,1 @@
+Use Dauren's verified portfolio content. Maintain all three locales and ordinary relative page links. Keep the site static and avoid adding personal identifiers, credentials, analytics, or a contact form that collects data. Run node verify.mjs after content or route changes. Record only tests actually executed.

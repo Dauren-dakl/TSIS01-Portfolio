@@ -1,0 +1,11 @@
+sequenceDiagram
+  actor V as Visitor
+  participant P as Current page
+  participant JS as Shared language script
+  participant N as Destination page
+  V->>P: Select language
+  P->>JS: Apply locale
+  JS->>P: Translate content and update link parameters
+  V->>P: Select another section
+  P->>N: Open relative link with lang parameter
+  N->>JS: Initialize with requested locale

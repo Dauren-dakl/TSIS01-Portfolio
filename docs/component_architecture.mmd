@@ -1,0 +1,5 @@
+classDiagram
+  PortfolioPage --> LocaleController : initializes
+  LocaleController --> ContentCatalog : reads
+  LocaleController --> PreferenceStore : remembers
+  PortfolioPage --> SharedStyles : loads
