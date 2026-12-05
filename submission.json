@@ -1,0 +1,19 @@
+{
+  "student_id": "24B032108",
+  "full_name": "Shaldarbek Dauren",
+  "group": "Tue, 13 - 16",
+  "site_url": "https://dauren-portfolio.page.gd/",
+  "repo_url": "https://github.com/Dauren-dakl/TSIS01-Portfolio",
+  "release_tag": "v1.0",
+  "vibe_platform": "ChatGPT (Codex Work Mode)",
+  "vibe_project_url": "https://chatgpt.com/share/6b14196f-8594-83ed-8730-d0da17b782e8",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "Static portfolio with external contact links."
+  ]
+}
