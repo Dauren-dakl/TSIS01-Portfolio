@@ -1,0 +1,3 @@
+GitHub: https://github.com/Dauren-dakl/TSIS01-Portfolio/tree/tsis-final
+AI tool documented in the evidence: ChatGPT (Codex Work Mode).
+Live site: https://dauren-portfolio.page.gd/
