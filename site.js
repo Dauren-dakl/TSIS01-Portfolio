@@ -99,3 +99,28 @@ selector.addEventListener('change', () => {
     history.replaceState(null, '', url.href);
   } catch {}
 });
+
+// TSIS language buttons
+{
+  const controls = document.querySelector('.tsis-languages');
+  const languageSelect = document.querySelector('#language');
+  if (controls && languageSelect) {
+    const buttons = controls.querySelectorAll('button[lang]');
+    const updateButtons = () => {
+      controls.setAttribute('aria-label', languageSelect.labels[0].textContent.trim());
+      for (const button of buttons) {
+        button.setAttribute('aria-pressed', String(button.lang === languageSelect.value));
+      }
+    };
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        languageSelect.value = button.lang;
+        languageSelect.dispatchEvent(new Event('change', { bubbles: true }));
+      });
+    }
+    languageSelect.addEventListener('change', updateButtons);
+    updateButtons();
+    languageSelect.labels[0].hidden = true;
+    controls.hidden = false;
+  }
+}
