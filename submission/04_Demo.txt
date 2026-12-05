@@ -1,0 +1,4 @@
+URL: https://dauren-portfolio.page.gd/
+Commit: v1.0
+Test credentials: not required
+Known limitations: Static portfolio with external contact links.
